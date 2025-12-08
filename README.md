@@ -1,11 +1,11 @@
 
-# NurseAI – Disease Analyzer 🩺🤖
+## Disease Analyzer 🩺🤖
 
 An intelligent disease prediction system powered by machine learning. NurseAI predicts possible diseases based on symptoms using trained classification models and provides insights like symptoms distribution, feature occurrence, ensemble performance, and dataset analysis.
 
 ## 🚀 Project Overview
 
-NurseAI is an end–to–end ML-driven disease prediction web application designed to analyze symptoms and identify likely diseases. The app integrates multiple trained models for reliable prediction and comparative evaluation. The project emphasizes data-driven feature encoding, extensive preprocessing, and statistical analysis of large synthetic and aggregated medical datasets.
+disease analyzer is an end–to–end ML-driven disease prediction web application designed to analyze symptoms and identify likely diseases. The app integrates multiple trained models for reliable prediction and comparative evaluation. The project emphasizes data-driven feature encoding, extensive preprocessing, and statistical analysis of large synthetic and aggregated medical datasets.
 
 ## 📊 Dataset & Preprocessing
 
@@ -51,4 +51,4 @@ Open http://localhost:5000 and select symptoms, model, and view prediction + met
 
 ## 👨‍⚕️ Conclusion
 
-NurseAI is a scalable ML-based disease analyzer demonstrating advanced preprocessing, model evaluation, and ensemble learning. Suitable for clinical dataset integration and real-world AI health systems.
+Disease analyzer is a scalable ML-based disease analyzer demonstrating advanced preprocessing, model evaluation, and ensemble learning. Suitable for clinical dataset integration and real-world AI health systems.
