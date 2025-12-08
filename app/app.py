@@ -14,6 +14,8 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 from werkzeug.security import generate_password_hash, check_password_hash
 import sqlite3
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Ensure 'static/graphs' directory exists
