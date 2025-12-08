@@ -1,0 +1,5 @@
+data/
+src/models/savedmodels/
+not_in_git/
+*.pkl
+*.csv
